@@ -12,10 +12,10 @@ Proteus is a robot made of identical modules that changes its shape during the t
 | `impressum.html`, `privacy.html` | Legal notice and privacy policy (German) |
 | `404.html` | Not-found page |
 | `assets/css/site.css` | Styles |
-| `assets/js/main.js` | Navigation, film player, looping clips with pause controls, scroll reveals |
+| `assets/css/lean.css` | Layout of the one-screen home page |
+| `assets/js/main.js` | Navigation, shape diagram, scroll reveals |
 | `assets/fonts/` | Archivo and IBM Plex Mono, self-hosted |
-| `assets/media/` | Videos, video posters and images |
-| `assets/img/` | Favicons |
+| `assets/img/` | Favicons, share image and team portraits |
 
 ## How it works
 
@@ -23,7 +23,7 @@ A static site with no build step. GitHub Pages serves it directly from the `main
 
 ## Local preview
 
-Serve the folder with any static server that supports HTTP range requests (Safari needs them to play video), for example:
+Serve the folder with any static server, for example:
 
 ```bash
 npx serve .

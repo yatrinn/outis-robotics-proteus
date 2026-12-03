@@ -1,0 +1,13 @@
+/* Lean landing page: one screen with the claim and the shape diagram, then team and contact. */
+.nav__cta { margin-left: auto; }
+.hero--lean { justify-content: center; }
+.lean__grid { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 2.6rem clamp(2rem, 1rem + 4vw, 5.5rem); align-items: center; padding-top: calc(var(--nav-h) + 2rem); padding-bottom: clamp(2rem, 5vh, 4rem); }
+.hero--lean .display.hero__title { font-size: clamp(2.4rem, 1.2rem + 3.4vw, 4.4rem); line-height: 0.96; max-width: 11em; }
+.hero--lean .hero__lead { max-width: 34ch; }
+.lean__status { display: flex; align-items: center; gap: 0.7rem; margin: clamp(2rem, 1.4rem + 2vw, 3.2rem) 0 0; color: var(--ink-2); font-size: 0.98rem; }
+.lean__status::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--ok); }
+.team--lean .section-head { padding-bottom: clamp(1.6rem, 1rem + 1.6vw, 2.4rem); }
+@media (max-width: 900px) {
+  .lean__grid { grid-template-columns: minmax(0, 1fr); padding-top: calc(var(--nav-h) + 2.5rem); }
+  .hero--lean .display.hero__title { max-width: 13em; }
+}
